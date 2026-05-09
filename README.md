@@ -1,3 +1,7 @@
+## Demo Video
+
+https://github.com/user-attachments/assets/b4febb8a-5002-4afd-b538-33164a8c05aa
+
 # ⚖️ AI Legal Contract Intelligence Agent
 
 > KI-gestützter MVP zur strukturierten Voranalyse von Vertrags- und Rechtstexten — entwickelt als Teil eines AI Enablement & Workflow Prototyping Portfolios.
